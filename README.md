@@ -209,6 +209,18 @@ Response:
 Used to verify that the API server is running.
 
 ---
+## Deployment
+
+The API is deployed on Render.
+
+Base URL:
+
+https://finance-dashboard-backend-m5lx.onrender.com
+
+Health Check:
+
+GET /health
+
 
 ## Quick API Testing Examples
 
